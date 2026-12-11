@@ -1,0 +1,55 @@
+body{
+    background-color: lightgray;
+    margin: 0;
+}
+
+.page-content {
+    width: min(760px, calc(100% - 2rem));
+    margin: 0 auto;
+    padding: 1.5rem 0;
+}
+
+.content-card {
+    margin-bottom: 1.5rem;
+    padding: 1.5rem;
+    border-radius: 12px;
+    background-color: white;
+}
+
+.content-card > img,
+.content-card > iframe {
+    display: block;
+    margin-inline: auto;
+}
+
+h1{
+    color: darkgreen; font-family: "Papyrus", sans-serif; font-size: 50px;
+}
+p{
+    color: black; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 18px;
+}
+ol{
+    color: black; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 18px;
+}
+ul{
+    color: black; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 18px;
+}
+
+.spacer {
+    height: 24px;
+}
+
+nav {
+    background-color: darkgreen;
+    padding: 12px max(1rem, calc((100% - 760px) / 2));
+}
+
+nav a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
